@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mishkova Ventures | Industrial, Commercial & Business Supplies</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="top-utility-bar">
+    <div class="container utility-flex">
+      <div class="utility-left">
+        <span><i class="fa-solid fa-truck-fast"></i> Pan-India B2B & B2C Dispatch</span>
+        <span class="hide-mobile"><i class="fa-solid fa-file-invoice"></i> GST Invoice Available on All Orders</span>
+      </div>
+      <div class="utility-right">
+        <a href="https://www.instagram.com/mishkovaventures?psln=c2I2MXBwYnZkeHBw" target="_blank" rel="noopener noreferrer" aria-label="Mishkova Ventures Instagram">
+          <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61594541714852" target="_blank" rel="noopener noreferrer" aria-label="Mishkova Ventures Facebook">
+          <i class="fa-brands fa-facebook"></i> Facebook
+        </a>
+        <a href="https://youtube.com/@mishkovaventures?si=sAKL8eoHTHtnM8v5" target="_blank" rel="noopener noreferrer" aria-label="Mishkova Ventures YouTube">
+          <i class="fa-brands fa-youtube"></i> YouTube
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header class="main-header">
+    <div class="container header-grid">
+      <!-- Brand Identity (Single Unified Professional Color) -->
+      <a href="#" class="brand-lockup" id="brandHomeBtn">
+        <img src="assets/logo.png" alt="Mishkova Ventures Logo" class="brand-logo" />
+        <div class="brand-text-wrap">
+          <span class="brand-title">MISHKOVA VENTURES</span>
+          <span class="brand-tagline">ONE-STOP B2B OFFICE SUPPLY</span>
+        </div>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="search-wrapper">
+        <select id="searchCategorySelect" aria-label="Filter by category">
+          <option value="ALL">All Categories</option>
+        </select>
+        <input type="text" id="globalSearchInput" placeholder="Search power tools, safety gear, electricals, office supplies, SKU..." />
+        <button type="button" id="globalSearchBtn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i> <span>Search</span>
+        </button>
+      </div>
+
+      <!-- Customer Actions -->
+      <div class="header-actions">
+        <button type="button" class="action-btn" id="openAccountBtn">
+          <i class="fa-regular fa-user"></i>
+          <div class="action-labels">
+            <small id="headerUserGreeting">Hello, Sign In</small>
+            <strong id="headerUserLabel">Account & Orders</strong>
+          </div>
+        </button>
+
+        <button type="button" class="action-btn" id="openWishlistBtn">
+          <div class="icon-badge-wrap">
+            <i class="fa-regular fa-heart"></i>
+            <span class="badge-count" id="wishlistCountBadge">0</span>
+          </div>
+          <div class="action-labels hide-tablet">
+            <small>Saved</small>
+            <strong>Wishlist</strong>
+          </div>
+        </button>
+
+        <button type="button" class="action-btn cart-trigger" id="openCartBtn">
+          <div class="icon-badge-wrap">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="badge-count" id="cartCountBadge">0</span>
+          </div>
+          <div class="action-labels">
+            <small id="headerCartTotal">₹0</small>
+            <strong>My Cart</strong>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category Ribbon -->
+    <nav class="category-nav">
+      <div class="container category-nav-inner">
+        <button type="button" class="all-cats-btn" id="mobileCatToggle">
+          <i class="fa-solid fa-bars"></i> Browse Categories
+        </button>
+        <div class="category-pills" id="topCategoryPills"></div>
+
+        <a href="about.html" class="store-about-link">
+          About Us
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <!-- Left Quick Category Sidebar (Desktop) -->
+      <aside class="hero-sidebar" id="heroCategorySidebar"></aside>
+
+      <!-- Center Hero Showcase -->
+      <div class="hero-banner">
+        <div class="hero-content">
+          <span class="hero-pill"><i class="fa-solid fa-shield-halved"></i> AUTHORIZED INDUSTRIAL & B2B STORE</span>
+          <h1>Everything Your Business & Workshop Needs, Delivered Fast.</h1>
+          <p>Source genuine power tools, electrical equipment, safety gear, material handling, and commercial supplies at transparent wholesale & retail prices.</p>
+          <div class="hero-cta-row">
+            <a href="#catalogSection" class="btn-primary">Explore Catalog <i class="fa-solid fa-arrow-right"></i></a>
+            <button type="button" class="btn-outline-light" id="bulkQuoteHeroBtn">Request Bulk Quote</button>
+          </div>
+          <div class="hero-trust-strip">
+            <div><strong>100%</strong><span>Genuine Products</span></div>
+            <div><strong>GST</strong><span>Input Tax Credit</span></div>
+            <div><strong>24-48h</strong><span>Express Dispatch</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Propositions Strip -->
+  <section class="trust-bar">
+    <div class="container trust-grid">
+      <div class="trust-card">
+        <i class="fa-solid fa-award"></i>
+        <div>
+          <h4>Verified Quality</h4>
+          <p>Direct manufacturer & authorized sourcing</p>
+        </div>
+      </div>
+      <div class="trust-card">
+        <i class="fa-solid fa-percent"></i>
+        <div>
+          <h4>Bulk Tier Discounts</h4>
+          <p>Use code <strong>MISHKOVA10</strong> for 10% off</p>
+        </div>
+      </div>
+      <div class="trust-card">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <h4>Dedicated Support</h4>
+          <p>Technical & procurement assistance</p>
+        </div>
+      </div>
+      <div class="trust-card">
+        <i class="fa-solid fa-rotate-left"></i>
+        <div>
+          <h4>Easy Replacement</h4>
+          <p>7-day hassle-free return policy</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Product Catalog -->
+  <main class="container catalog-layout" id="catalogSection">
+    <!-- Filters Sidebar -->
+    <aside class="filters-panel" id="filtersPanel">
+      <div class="filter-header">
+        <h3><i class="fa-solid fa-sliders"></i> Filter Products</h3>
+        <button type="button" class="link-btn" id="resetFiltersBtn">Reset All</button>
+      </div>
+
+      <div class="filter-group">
+        <h4>Categories</h4>
+        <div id="sidebarCategoryFilters" class="filter-list"></div>
+      </div>
+
+      <div class="filter-group">
+        <h4>Maximum Price: <span id="priceRangeValue">₹1,00,000</span></h4>
+        <input type="range" id="priceRangeSlider" min="500" max="100000" step="500" value="100000" />
+      </div>
+
+      <div class="filter-group">
+        <h4>Availability</h4>
+        <label class="checkbox-row">
+          <input type="checkbox" id="inStockOnlyCheckbox" /> In Stock Only
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="gstEligibleCheckbox" /> GST Invoice Eligible
+        </label>
+      </div>
+    </aside>
+
+    <!-- Product Grid Area -->
+    <section class="catalog-main">
+      <div class="catalog-toolbar">
+        <div>
+          <h2 id="activeCategoryHeading">All Products</h2>
+          <p class="result-count"><span id="productCountText">0</span> products available</p>
+        </div>
+        <div class="sort-controls">
+          <label for="sortSelect">Sort by:</label>
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="discount">Highest Discount</option>
+            <option value="newest">Newest Arrivals</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Mishkova Ventures Logo" class="footer-logo" />
+          <span class="footer-brand-name">MISHKOVA VENTURES</span>
+        </div>
+        <p>Your trusted procurement partner for industrial tools, electrical systems, safety gear, packaging, and enterprise supplies across India.</p>
+        <div class="social-links-row">
+          <a href="https://www.instagram.com/mishkovaventures?psln=c2I2MXBwYnZkeHBw" target="_blank" rel="noopener noreferrer" class="social-pill instagram">
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61594541714852" target="_blank" rel="noopener noreferrer" class="social-pill facebook">
+            <i class="fa-brands fa-facebook"></i> Facebook
+          </a>
+          <a href="https://youtube.com/@mishkovaventures?si=sAKL8eoHTHtnM8v5" target="_blank" rel="noopener noreferrer" class="social-pill youtube">
+            <i class="fa-brands fa-youtube"></i> YouTube
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Top Categories</h4>
+        <ul id="footerCategoriesList"></ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Services</h4>
+        <ul>
+          <li><a href="#" id="footerTrackOrderBtn">Track Your Order</a></li>
+          <li><a href="#" id="footerAccountBtn">My Profile & Saved Addresses</a></li>
+          <li><a href="#" id="footerWishlistBtn">Saved Wishlist</a></li>
+          <li><a href="#" id="footerBulkBtn">Bulk & Corporate Enquiry</a></li>
+          <li><a href="about.html">About Mishkova Ventures</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <p><i class="fa-solid fa-envelope"></i> mishkovaventures@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i> +91 85888 22504 (Mon–Sat, 9 AM – 7 PM)</p>
+        <p><i class="fa-solid fa-location-dot"></i> Near Hindan Airport Dilshad Extension, Shahibabad, Ghaziabad, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="currentYear"></span> MISHKOVA VENTURES. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View / Full Specification Modal -->
+  <div class="modal-backdrop" id="productDetailModal">
+    <div class="modal-card modal-lg">
+      <button type="button" class="modal-close" data-close="productDetailModal">×</button>
+      <div id="productDetailBody"></div>
+    </div>
+  </div>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cartDrawer">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3><i class="fa-solid fa-cart-shopping"></i> Your Shopping Cart</h3>
+        <button type="button" class="modal-close" data-close="cartDrawer">×</button>
+      </div>
+      <div class="drawer-body" id="cartItemsContainer"></div>
+      <div class="drawer-footer">
+        <div class="coupon-box">
+          <input type="text" id="couponInput" placeholder="Coupon code (try MISHKOVA10)" />
+          <button type="button" id="applyCouponBtn">Apply</button>
+        </div>
+        <div class="cart-summary-rows">
+          <div><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+          <div><span>GST (Included)</span><span id="cartGst">₹0</strong></div>
+          <div id="discountRow" class="hidden"><span>Discount</span><strong class="text-success" id="cartDiscount">-₹0</strong></div>
+          <div class="grand-total"><span>Total Payable</span><strong id="cartGrandTotal">₹0</strong></div>
+        </div>
+        <button type="button" class="btn-primary w-100" id="proceedCheckoutBtn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Drawer -->
+  <div class="drawer-backdrop" id="wishlistDrawer">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3><i class="fa-solid fa-heart"></i> Saved Wishlist</h3>
+        <button type="button" class="modal-close" data-close="wishlistDrawer">×</button>
+      </div>
+      <div class="drawer-body" id="wishlistItemsContainer"></div>
+    </div>
+  </div>
+
+  <!-- Customer Sign Up / Login & Profile Dashboard Modal -->
+  <div class="modal-backdrop" id="accountModal">
+    <div class="modal-card modal-lg">
+      <button type="button" class="modal-close" data-close="accountModal">×</button>
+      <div id="accountModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close="checkoutModal">×</button>
+      <div id="checkoutModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
